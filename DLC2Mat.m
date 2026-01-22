@@ -27,15 +27,10 @@ function dlc = DLC2Mat(csvFilePath, varargin)
 %
 % AUTHOR
 %   Staf Bauer
-%   Add affiliation / lab / contact here if you want.
+%   Erasmus MC, Neuroscience Department. Chris de Zeeuws' lab.
 %
-% LICENSE
-%   Choose a license for GitHub (MIT/BSD/GPL). Put it in a LICENSE file.
 %
-% CITATION
-%   If you use this code, please cite: <your DOI / paper / GitHub URL>.
-%
-% Version: 1.0.0  (2026-01-22)
+% Version: 1.0.1  (2026-01-22)
 
 % ------------------------- Parse inputs -------------------------
 p = inputParser;
